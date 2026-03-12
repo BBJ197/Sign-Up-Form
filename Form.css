@@ -117,6 +117,7 @@ h3{
 }
 
 input{
+    border: 2px solid #000;
     height: 3vh;
     width: 20vw;
 }
@@ -128,7 +129,14 @@ input:hover{
 input:active {
     height: 3.3vh;
     width: 20.3vw;
-    border-color: blue;
+}
+
+input:user-valid{
+    border-color: green;
+}
+
+input:user-invalid{
+    border-color: red;
 }
 
 .submit{
