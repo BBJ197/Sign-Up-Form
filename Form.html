@@ -16,32 +16,31 @@
     </div>
     <div class="right">
         <h2 class="leftTitle">This is a web app developed using html, css and js. Its one of the project under Intermediate HTML and CSS Course.</h2>
-        <div class="signUpForm">
-            <form action="#" method="GET">
-                <h3>Let's Do This!</h3>
-                <div class="name">
-                    <label form="FirstName">First Name</label>
-                    <input type="text" name="FirstName" id="FirstName">
-                    <label form="LastName">Last Name</label>
-                    <input type="text" name="LastName" id="LastName">
-                </div>
-                <div class="emailPno">
-                    <label form="email">Email</label>
-                    <input type="email" name="email" id="email">
-                    <label form="phoneNo">Email</label>
-                    <input type="text" name="phoneNo" id="phoneNo">
-                </div>
-                <div class="password">
-                    <label form="password">Password</label>
-                    <input type="password" name="password" id="password">
-                    <label form="Cpassword">Confirm Password</label>
-                    <input type="password" name="Cpassword" id="Cpassword">
+            <form action="#" method="post">
+                <div class="signUpForm">
+                    <h3>Let's Do This!</h3>
+                    <div class="name">
+                        <label for="FirstName">First Name</label>
+                        <input type="text" name="FirstName" id="FirstName" pattern="[A-Za-z]{3,20}" placeholder="Abebe">
+                        <label for="LastName">Last Name</label>
+                        <input type="text" name="LastName" id="LastName" pattern="[A-Za-z]{3,20}" placeholder="Bedaso">
+                    </div>
+                    <div class="emailPno">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" placeholder="abebebedaso@gmail.com">
+                        <label for="phoneNo">Phone Number</label>
+                        <input type="text" name="phoneNo" id="phoneNo" placeholder="09********" pattern="09[0-9]{8}">
+                    </div>
+                    <div class="password">
+                        <label for="password">Password</label>
+                        <input type="password" name="password" id="password" title="Insert atleast 1 capital, 1 small, 1 number and 1 character with total length of 8" pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,}">
+                        <label for="Cpassword">Confirm Password</label>
+                        <input type="password" name="Cpassword" id="Cpassword">
+                    </div>
+                    <button type="submit">create Account</button>
                 </div>
             </form>
-        </div>
-        <button>create Account</button>
-        <p>Already have an account? </p>
-        <a href="#">Login</a>
+        <p>Already have an account? <a href="#">Login</a></p>
     </div>
 </body>
 </html>
