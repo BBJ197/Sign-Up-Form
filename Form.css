@@ -1,0 +1,74 @@
+:root{
+    --bg-color: #effae4;
+    --bg-image: url(https://images.unsplash.com/photo-1585202900225-6d3ac20a6962?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    --logo-color: white;
+    --text-color: rgb(0, 0, 48);
+    --logo-size: 10vh;
+    --footer-size: 1.5vh;
+    --footer-color: rgba(255, 255, 255, 0.78);
+    --text-font: Arial, sans-serif;
+}
+
+@font-face {
+    font-family: 'Norse';
+    src: url('Font/Norse.woff2') format('woff2'),
+        url('Font/Norse.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    font-family: var(--text-font);
+}
+
+.left{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 40%;
+    background-image: var(--bg-image, var(--bg-color));
+    position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: var(--bg-color, gray);
+    height: 100vh;
+}
+
+.logo {
+    display: flex;
+    gap: 10px;
+    background-color: rgba(0, 0, 0, 0.65);
+    justify-content: center;
+    margin-top: 20vh;
+    padding: 20px;
+}
+
+.logoImg{
+    width: 7vw;
+    height: 10vh;
+}
+
+.logoName {
+    font-family: Norse;
+    color: var(--logo-color);
+    font-size: var(--logo-size);
+}
+
+.right {
+    background-color: var(--bg-color);
+}
+
+.photoFooter{
+    color: var(--footer-color);
+    font-size: var(--footer-size);
+    padding: 1.5vh;
+    text-align: center;
+}
+
+.photoFooter a{
+    color: var(--footer-color);
+}
