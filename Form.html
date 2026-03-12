@@ -15,32 +15,47 @@
         <div class="photoFooter">Photo by <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA" target="_blank">Halie West</a> on <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA" target="_blank">Unsplash</a></div>
     </div>
     <div class="right">
-        <h2 class="leftTitle">This is a web app developed using html, css and js. Its one of the project under Intermediate HTML and CSS Course.</h2>
+        <h2 class="rightTitle">This is a web app developed using html, css and js. Its one of the project under Intermediate HTML and CSS Course. <br><i>Sign up now</i> to get started</h2>
+        <h2 class="rightTitle2">You know u want to.</h2>
             <form action="#" method="post">
                 <div class="signUpForm">
                     <h3>Let's Do This!</h3>
                     <div class="name">
-                        <label for="FirstName">First Name</label>
-                        <input type="text" name="FirstName" id="FirstName" pattern="[A-Za-z]{3,20}" placeholder="Abebe">
-                        <label for="LastName">Last Name</label>
-                        <input type="text" name="LastName" id="LastName" pattern="[A-Za-z]{3,20}" placeholder="Bedaso">
+                        <div>
+                        <label for="FirstName">First Name <br></label>
+                        <input type="text" name="FirstName" id="FirstName" pattern="[A-Za-z]{3,20}" placeholder="Abebe" required>
+                    </div>
+                    <div>
+                        <label for="LastName">Last Name <br></label>
+                        <input type="text" name="LastName" id="LastName" pattern="[A-Za-z]{3,20}" placeholder="Bedaso" required>
+                    </div>
                     </div>
                     <div class="emailPno">
-                        <label for="email">Email</label>
-                        <input type="email" name="email" id="email" placeholder="abebebedaso@gmail.com">
-                        <label for="phoneNo">Phone Number</label>
-                        <input type="text" name="phoneNo" id="phoneNo" placeholder="09********" pattern="09[0-9]{8}">
+                    <div>
+                        <label for="email">Email <br></label>
+                        <input type="email" name="email" id="email" placeholder="abebebedaso@gmail.com" required>
+                    </div>
+                    <div>
+                        <label for="phoneNo">Phone Number <br></label>
+                        <input type="text" name="phoneNo" id="phoneNo" placeholder="09********" pattern="09[0-9]{8}" required>
+                    </div>
                     </div>
                     <div class="password">
-                        <label for="password">Password</label>
-                        <input type="password" name="password" id="password" title="Insert atleast 1 capital, 1 small, 1 number and 1 character with total length of 8" pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,}">
-                        <label for="Cpassword">Confirm Password</label>
-                        <input type="password" name="Cpassword" id="Cpassword">
+
+                    <div>
+                        <label for="password">Password <br></label>
+                        <input type="password" name="password" id="password" title="Insert atleast 1 capital, 1 small, 1 number and 1 character with total length of 8" pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,}" required>
                     </div>
-                    <button type="submit">create Account</button>
+                    <div>
+                        <label for="Cpassword">Confirm Password <br></label>
+                        <input type="password" name="Cpassword" id="Cpassword" required>
+                    </div>
+
+                    </div>
                 </div>
+                <button type="submit" class="submit">Create Account</button>
             </form>
-        <p>Already have an account? <a href="#">Login</a></p>
+        <p class="missage">Already have an account? <a href="#">Login</a></p>
     </div>
 </body>
 </html>
